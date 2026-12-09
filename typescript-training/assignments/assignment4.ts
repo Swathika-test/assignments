@@ -56,6 +56,7 @@ if(amount > 0){
 creditCount++;         //to find total number of credit
 totalCredit = totalCredit + amount;       //total amount credited
 
+//suspecious credit transaction
 if(amount > 10000){
 suspeciousCount++;
 console.log(`Suspicious credit Transaction with ${amount}`);
@@ -63,10 +64,9 @@ console.log(`Suspicious credit Transaction with ${amount}`);
 
 }else if(amount < 0){
 debitCount++;       //total no.of debit
-
 totalDebit = totalDebit + amount;    //total amount debited
 
-
+//suspecious debit transaction
 if(amount < -10000){
 suspeciousCount++ ;
 console.log(`Suspicious debit Transaction with ${amount}`); 
